@@ -1,6 +1,6 @@
 
-![Peek 2022-09-05 17-24](https://user-images.githubusercontent.com/9048813/188481372-0899fc11-6b9f-4e2e-8dae-6b26eb6f80fb.gif)
-![Peek 2022-09-05 17-34](https://user-images.githubusercontent.com/9048813/188483352-021f3db2-2331-4ad5-aecf-f0c6b606591d.gif)
+![Animated Clock](https://user-images.githubusercontent.com/9048813/188481372-0899fc11-6b9f-4e2e-8dae-6b26eb6f80fb.gif)
+![Configurable Themes](https://user-images.githubusercontent.com/9048813/188483352-021f3db2-2331-4ad5-aecf-f0c6b606591d.gif)
 
 
 
